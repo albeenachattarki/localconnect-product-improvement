@@ -8,3 +8,5 @@
 - [x] Public repository created
 
 Repository: https://github.com/albeenachattarki/localconnect-product-improvement
+Pull request: https://github.com/albeenachattarki/localconnect-product-improvement/pull/1
+Video: https://drive.google.com/file/d/118SFOIc7XD_potgjtohqyMmZYh15X5H4/view?usp=sharing
